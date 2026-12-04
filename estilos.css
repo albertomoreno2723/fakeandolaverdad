@@ -53,22 +53,3 @@ body {
   }
 
 }
-
-.tabla-responsive {
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
-.tabla-responsive table {
-    width: 100%;
-    border-collapse: collapse;
-    min-width: 600px;
-}
-
-.tabla-responsive th,
-.tabla-responsive td {
-    padding: 10px;
-    border: 1px solid #ddd;
-    white-space: nowrap;
-}
