@@ -53,3 +53,13 @@ body {
   }
 
 }
+
+@media (max-width: 600px) {
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 5px;
+    }
+}
