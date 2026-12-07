@@ -9,6 +9,16 @@ body {
   font-family: 'MiNuevaFuente', sans-serif;
 }
 
+@media screen and (max-width: 768px) {
+    body {
+        font-family: 'MiNuevaFuente', sans-serif;
+    }
+
+    h1, h2, h3, p, a, button {
+        font-family: 'MiNuevaFuente', sans-serif;
+    }
+}
+
 .contenedor {
   width: 90%;
   max-width: 1200px;
